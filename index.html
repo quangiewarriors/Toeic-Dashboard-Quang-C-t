@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOEIC Mastery | 30 Days Challenge</title>
+    <meta name="description" content="Dashboard quản lý lộ trình học TOEIC 30 ngày.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons for premium icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+
+    <main class="dashboard-container">
+        <!-- Header Section -->
+        <header class="header glass-panel">
+            <div class="header-content">
+                <div class="branding">
+                    <i class="ph-fill ph-target"></i>
+                    <div>
+                        <h1>TOEIC Mastery <span>990</span></h1>
+                        <p>Complete TOEIC 30-Day Sprint</p>
+                    </div>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-stats">
+                        <span class="progress-label">Tiến độ khóa học</span>
+                        <span class="progress-percentage" id="progress-text">0%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" id="progress-fill"></div>
+                    </div>
+                    <p class="progress-detail"><span id="completed-count">0</span>/30 ngày hoàn thành</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <section class="timeline-section">
+            <div class="section-header">
+                <h2>Lộ Trình Của Bạn</h2>
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">Tất cả</button>
+                    <button class="filter-btn" data-filter="pending">Chưa học</button>
+                    <button class="filter-btn" data-filter="completed">Đã xong</button>
+                </div>
+            </div>
+
+            <div class="timeline-grid" id="timeline-container">
+                <!-- Timeline cards will be injected by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
